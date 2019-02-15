@@ -25,20 +25,21 @@ c.‘Courses’, the user will be shown a submenu that lists various departments
 Languages Used: HTML, CSS, Bootstrapping, Jquery, Javascript
 Workflow of the Application:
 This is the login page, where the user can enter their credentials.
+
 ![Login Page](https://github.com/Lohithayenugu/Web/blob/master/Lab1/Documentation/login_page.PNG?raw=true)
 
 
 If the user tabs out of the user name field without giving a value, it shows a validation that ”username is required”
 
-
+![Login user error](https://github.com/Lohithayenugu/Web/blob/master/Lab1/Documentation/login_user_error.PNG?raw=true)
 
 If the user tabs out of the password field without giving a value, it shows a validation that ”password is required”
 
-
+![Login password error](https://github.com/Lohithayenugu/Web/blob/master/Lab1/Documentation/login_password_error.PNG?raw=true)
 
 If the user gives invalid credentials, on clicking the login button, it shows a validation that “Invalid login Credentilas”.
 
-
+![Invalid error](https://github.com/Lohithayenugu/Web/blob/master/Lab1/Documentation/login_invaliderror.PNG?raw=true)
 
 This is how the Homepage looks like. The user can navigate to various pages on the application using the left navigation bar. The user can logout of the application at anytime using the “logout” button on the header.
 
