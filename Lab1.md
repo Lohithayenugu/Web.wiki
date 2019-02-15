@@ -51,38 +51,40 @@ On clicking “My Profile” in the navigation bar, the user details are display
 
 On clicking “Enrollments”, the following submenu is displayed.
 
-
+![Enrollments](https://github.com/Lohithayenugu/Web/blob/master/Lab1/Documentation/recentenrollments_nav.PNG?raw=true)
 
 The following screen will be dispalyed, if the user selects all enrollments. All Enrollment screen displays all the enrollments of the user.
 
-
+![All Enrollments](https://github.com/Lohithayenugu/Web/blob/master/Lab1/Documentation/allenrollments.PNG?raw=true)
 
 The following screen will be dispalyed, if the user selects recent enrollments. Recent Enrollment screen displays all the recent enrollments of the user.
 
-
+![Recent Enrollments](https://github.com/Lohithayenugu/Web/blob/master/Lab1/Documentation/recentenrollments.PNG?raw=true)
 
 On clicking “Courses”, the following submenu is displayed.
 
-
+![Courses](https://github.com/Lohithayenugu/Web/blob/master/Lab1/Documentation/courses_nav.PNG?raw=true)
 
 Upon selecting the department, we will be navigated to the respective department page. In this document, we have provided screenshots for Computer Science department. Upon selecting computer science, the following screen will be displayed (it is similar for other departments too except the information).
 
-
+![CS UG](https://github.com/Lohithayenugu/Web/blob/master/Lab1/Documentation/computerscience_UG.PNG?raw=true)
 
 The user can select the course career using the course career dropdown and can view the courses for the respective course career.
 
-
+![CS Select](https://github.com/Lohithayenugu/Web/blob/master/Lab1/Documentation/compurtscience_select.png?raw=true)
 
 Below is the screen that lists all the courses for graduate course career.To enroll into a specific course, the user can click on “enroll now” button of that course. For the previously enrolled courses “enroll now” button will not be available.
 
-
+![CS G](https://github.com/Lohithayenugu/Web/blob/master/Lab1/Documentation/computerscience.PNG?raw=true)
 
 After clicking the “enroll now” button, the user has been enrolled into that course and a success message “successfully enrolled” will be displayed.
 
-
+![Success Message](https://github.com/Lohithayenugu/Web/blob/master/Lab1/Documentation/enrolled_sucess.PNG?raw=true)
 
 The user can logout of the application anytime using the “logout” button in the header region.
 
-
+![Logout](https://github.com/Lohithayenugu/Web/blob/master/Lab1/Documentation/logout.PNG?raw=true)
 
 Guest user can only view the details of the courses, but cannot enroll in the courses.
+
+![Guest User](https://github.com/Lohithayenugu/Web/blob/master/Lab1/Documentation/guest_ee.PNG?raw=true)
