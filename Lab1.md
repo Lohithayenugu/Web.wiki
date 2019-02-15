@@ -25,7 +25,7 @@ c.‘Courses’, the user will be shown a submenu that lists various departments
 Languages Used: HTML, CSS, Bootstrapping, Jquery, Javascript
 Workflow of the Application:
 This is the login page, where the user can enter their credentials.
-
+![Login Page](https://github.com/Lohithayenugu/Web/blob/master/Lab1/Documentation/login_page.PNG?raw=true)
 
 
 If the user tabs out of the user name field without giving a value, it shows a validation that ”username is required”
