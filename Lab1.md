@@ -43,11 +43,11 @@ If the user gives invalid credentials, on clicking the login button, it shows a 
 
 This is how the Homepage looks like. The user can navigate to various pages on the application using the left navigation bar. The user can logout of the application at anytime using the “logout” button on the header.
 
-
+![Home](https://github.com/Lohithayenugu/Web/blob/master/Lab1/Documentation/home.PNG?raw=true)
 
 On clicking “My Profile” in the navigation bar, the user details are displayed.
 
-
+![Profile](https://github.com/Lohithayenugu/Web/blob/master/Lab1/Documentation/profile1.PNG?raw=true)
 
 On clicking “Enrollments”, the following submenu is displayed.
 
