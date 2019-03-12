@@ -12,22 +12,22 @@ In the source code, we need to edit the customer-edit.component.ts and customer-
 
 
 Outputs:
-![](https://github.com/Lohithayenugu/Web/blob/master/ICP_7/1.png)<br/>
+![](https://github.com/Lohithayenugu/Web/blob/master/ICP_7/Images/1.png)<br/>
 
-![](https://github.com/Lohithayenugu/Web/blob/master/ICP_7/2.png)<br/>
+![](https://github.com/Lohithayenugu/Web/blob/master/ICP_7/Images/2.png)<br/>
 
-![](https://github.com/Lohithayenugu/Web/blob/master/ICP_7/3.png)<br/>
+![](https://github.com/Lohithayenugu/Web/blob/master/ICP_7/Images/3.png)<br/>
 
 The below screenshot shows the created list of customers in the application
-![](https://github.com/Lohithayenugu/Web/blob/master/ICP_7/4.png)<br/>
+![](https://github.com/Lohithayenugu/Web/blob/master/ICP_7/Images/4.png)<br/>
 
 
 Source Code Screens:
 
-![](https://github.com/Lohithayenugu/Web/blob/master/ICP_7/5.png)<br/>
+![](https://github.com/Lohithayenugu/Web/blob/master/ICP_7/Images/5.png)<br/>
 
 
-![](https://github.com/Lohithayenugu/Web/blob/master/ICP_7/6.png)<br/>
+![](https://github.com/Lohithayenugu/Web/blob/master/ICP_7/Images/6.png)<br/>
 
 
-![](https://github.com/Lohithayenugu/Web/blob/master/ICP_7/7.png)<br/>
+![](https://github.com/Lohithayenugu/Web/blob/master/ICP_7/Images/7.png)<br/>
