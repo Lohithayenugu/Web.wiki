@@ -4,7 +4,7 @@
 <br>
 Task1: Language Translator using REST API
 
-The first task is to convert the text given as input from one language to the desired language using Yandex Translator API
+The first task is to convert the text given as input from one language to the desired language using Yandex Translator API.<br>
 Application Demo Screenshot:
 
 <img src="https://github.com/Boyapatiramya/WEB/blob/master/ICP4/icp5-images/icp5-1.png?raw=true"/>
