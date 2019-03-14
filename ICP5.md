@@ -2,7 +2,7 @@
 <b><h4>Video Link for ICP 5:</h4></b>
 <a href="https://youtu.be/OPSt7UtO4gk">Click Here</a><br>
 <br>
-**Task1:** **Language Translator using REST API**
+<b>Task1: Language Translator using REST API</b>
 
 The first task is to convert the text given as input from one language to the desired language using Yandex Translator API.<br>
 Application Demo Screenshot:
@@ -19,7 +19,7 @@ Here we have selected FROM language as GERMAN and TO language as ENGLISH, and th
 <br>
 <img src="https://github.com/Boyapatiramya/WEB/blob/master/ICP4/icp5-images/icp5-4.png?raw=true"/>
 <br><br>
-**Task2: Nearby Restaurant using REST API**
+<b>Task2: Nearby Restaurant using REST API</b>
 <br>
 Here I am using the FoursquareAPI to get the nearby resturants as per the given food name
 Application Demo Screenshot:
